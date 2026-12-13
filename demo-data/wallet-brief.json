@@ -1,0 +1,80 @@
+{
+  "wallet": "BJE5MMbqXjVwjAF7oxwPYXnTXDyspzZyt4vwenNw5ruG",
+  "sol": 0.055633622,
+  "sol_value_usd": 3.2,
+  "total_priced_usd": 12.51,
+  "holdings": [
+    {
+      "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "amount": 9.31,
+      "frozen": false,
+      "delegate": false,
+      "price_usd": 1.0009832086574724,
+      "value_usd": 9.319153672601068
+    },
+    {
+      "mint": "JA1SyycEdeuVxNfJyXnhP63E37MFbmUTBd2uDgavZE9L",
+      "amount": 30000000.0,
+      "frozen": false,
+      "delegate": false,
+      "price_usd": null,
+      "value_usd": null
+    },
+    {
+      "mint": "CA4ppFfrVWPsBPY1BezLhY7vnY1qtjhfNPoqb56fLGtw",
+      "amount": 250000000.0,
+      "frozen": false,
+      "delegate": false,
+      "price_usd": null,
+      "value_usd": null
+    },
+    {
+      "mint": "A49NCfXSLbzRoAxHbLYsVaBrQh3Mz1tp5zoZdySKA7H5",
+      "amount": 5379947103.0,
+      "frozen": false,
+      "delegate": false,
+      "price_usd": null,
+      "value_usd": null
+    },
+    {
+      "mint": "E4w6KCf4mkm37GWZvzQRA4QBgQMwv9s9b2QnLSnS8wM8",
+      "amount": 35000000.0,
+      "frozen": false,
+      "delegate": false,
+      "price_usd": null,
+      "value_usd": null
+    },
+    {
+      "mint": "ExBdYtURRdYonEW3BRLR86EhWsHm3KBEtf9XZwMYCpSv",
+      "amount": 15000.0,
+      "frozen": false,
+      "delegate": false,
+      "price_usd": null,
+      "value_usd": null
+    },
+    {
+      "mint": "MaxEArHihenC7dXcNtuD18h2WbkWhw9GnBAxUQNaqRA",
+      "amount": 50000000.0,
+      "frozen": false,
+      "delegate": false,
+      "price_usd": null,
+      "value_usd": null
+    },
+    {
+      "mint": "T8oUYXYyeNvFG5QGhUK58AsxAkpn2vWJ54Vm8dqpEez",
+      "amount": 1000.0,
+      "frozen": false,
+      "delegate": false,
+      "price_usd": null,
+      "value_usd": null
+    }
+  ],
+  "flags": [
+    "Concentration: top holding is 74% of priced value",
+    "7 holding(s) have no CoinGecko price (illiquid or unknown long-tail token)"
+  ],
+  "sources": [
+    "Solana RPC getBalance/getTokenAccountsByOwner",
+    "CoinGecko /onchain/simple/networks/solana/token_price"
+  ]
+}
