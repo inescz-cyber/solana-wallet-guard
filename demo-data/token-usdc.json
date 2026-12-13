@@ -1,0 +1,24 @@
+{
+  "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+  "name": "USD Coin",
+  "symbol": "USDC",
+  "gt_score": 79.22077922077922,
+  "gt_verified": true,
+  "price_usd": "1.0009832087",
+  "liquidity_usd_top_pools": 8612885218.54,
+  "coingecko_error": null,
+  "mint_authority": "BJE5MMbqXjVwjAF7oxwPYXnTXDyspzZyt4vwenNw5ruG",
+  "freeze_authority": "7dGbd2QZcCKcTndnHcTL8q7SMVXAkp688NTQYwrRCrar",
+  "top10_supply_pct": null,
+  "risk_score_ours": 10,
+  "verdict": "ALLOW",
+  "reasons": [
+    "Mint authority live (issuer-controlled, GT Verified)",
+    "Freeze authority live (issuer-controlled, GT Verified)"
+  ],
+  "note": "Risk score and verdict are computed by this agent, not CoinGecko fields.",
+  "sources": [
+    "CoinGecko token info + token data/top_pools",
+    "Solana RPC getAccountInfo/getTokenSupply/getTokenLargestAccounts"
+  ]
+}
