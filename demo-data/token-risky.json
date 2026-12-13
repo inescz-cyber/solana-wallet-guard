@@ -1,0 +1,24 @@
+{
+  "mint": "JA1SyycEdeuVxNfJyXnhP63E37MFbmUTBd2uDgavZE9L",
+  "name": "Retard Finder Coin",
+  "symbol": "RFC",
+  "gt_score": 16.623376623376625,
+  "gt_verified": false,
+  "price_usd": null,
+  "liquidity_usd_top_pools": 0,
+  "coingecko_error": null,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "top10_supply_pct": null,
+  "risk_score_ours": 40,
+  "verdict": "WARN",
+  "reasons": [
+    "Top-pool liquidity only $0",
+    "Not GT Verified on CoinGecko (metadata unvetted)"
+  ],
+  "note": "Risk score and verdict are computed by this agent, not CoinGecko fields.",
+  "sources": [
+    "CoinGecko token info + token data/top_pools",
+    "Solana RPC getAccountInfo/getTokenSupply/getTokenLargestAccounts"
+  ]
+}
